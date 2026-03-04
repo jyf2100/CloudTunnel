@@ -1,0 +1,21 @@
+{
+  "services": [
+    { "name": "api", "port": 3000, "description": "后端 API" },
+    { "name": "web", "port": 8080, "description": "前端页面" }
+  ],
+  "tunnel": {
+    "type": "quick",
+    "namedTunnel": {
+      "id": "",
+      "credentialsFile": ""
+    }
+  },
+  "auth": {
+    "tokenLength": 8,
+    "expireMinutes": 60,
+    "loginPageTitle": "安全访问验证"
+  },
+  "admin": {
+    "port": 9999
+  }
+}

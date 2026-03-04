@@ -1,0 +1,66 @@
+/* src/admin/ui/style.css */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f5f7fa; min-height: 100vh; padding: 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+h1 { font-size: 24px; color: #333; }
+.status { color: #27ae60; font-weight: bold; }
+.card { background: white; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+h2 { font-size: 18px; color: #333; margin-bottom: 16px; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+.hint { color: #999; font-size: 12px; font-weight: normal; }
+
+/* 添加服务表单 */
+.add-form { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.add-form input { padding: 10px 12px; border: 1px solid #ddd; border-radius: 4px; flex: 1; min-width: 120px; }
+.add-form input:focus { outline: none; border-color: #667eea; }
+.add-form select { padding: 10px 12px; border: 1px solid #ddd; border-radius: 4px; background: white; cursor: pointer; min-width: 120px; }
+.add-form select:focus { outline: none; border-color: #667eea; }
+
+/* 服务卡片 */
+.service-card { background: #f8f9fa; border-radius: 8px; padding: 16px; margin-bottom: 12px; border-left: 4px solid #667eea; }
+.service-card.disabled { border-left-color: #ccc; opacity: 0.7; }
+.service-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.service-name { font-size: 18px; font-weight: bold; color: #333; }
+.service-port { color: #666; font-size: 14px; }
+.service-info { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; margin-bottom: 8px; }
+.service-info label { color: #888; font-size: 13px; width: 60px; }
+.service-info .value { font-family: 'Monaco', 'Consolas', monospace; font-size: 13px; color: #333; word-break: break-all; }
+.service-info .value.url { color: #667eea; }
+
+/* 按钮 */
+.btn { padding: 8px 16px; border: 1px solid #ddd; border-radius: 4px; background: white; cursor: pointer; font-size: 14px; transition: all 0.2s; }
+.btn:hover { background: #f5f5f5; }
+.btn-small { padding: 4px 10px; font-size: 12px; }
+.btn-primary { background: #667eea; color: white; border-color: #667eea; }
+.btn-primary:hover { background: #5a6fd6; }
+.btn-danger { color: #e74c3c; border-color: #e74c3c; }
+.btn-danger:hover { background: #e74c3c; color: white; }
+.btn-success { color: #27ae60; border-color: #27ae60; }
+.btn-success:hover { background: #27ae60; color: white; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 服务操作按钮组 */
+.service-actions { display: flex; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee; }
+
+/* 加载状态 */
+.loading { text-align: center; padding: 40px; color: #999; }
+
+/* Toast 消息 */
+.toast { position: fixed; bottom: 20px; right: 20px; padding: 12px 20px; background: #333; color: white; border-radius: 4px; font-size: 14px; opacity: 0; transition: opacity 0.3s; }
+.toast.show { opacity: 1; }
+.toast.success { background: #27ae60; }
+.toast.error { background: #e74c3c; }
+
+/* 服务类型标签 */
+.badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 500; margin-left: 8px; text-transform: uppercase; }
+.badge-http { background: #e3f2fd; color: #1976d2; }
+.badge-ws { background: #f3e5f5; color: #7b1fa2; }
+
+/* 配置行 */
+.config-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+.config-row label { width: 120px; color: #666; font-size: 14px; }
+.config-row input { padding: 8px 12px; border: 1px solid #ddd; border-radius: 4px; width: 100px; }
+.config-row .hint { color: #999; font-size: 12px; }

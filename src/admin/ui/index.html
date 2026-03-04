@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudTunnel 管理面板</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>CloudTunnel 管理面板</h1>
+      <span class="status">● 运行中</span>
+    </header>
+
+    <section class="card">
+      <h2>添加新服务</h2>
+      <div class="add-form">
+        <input type="text" id="new-service-name" placeholder="服务名称 (如 api)" />
+        <input type="number" id="new-service-port" placeholder="端口 (如 3000)" />
+        <select id="new-service-type">
+          <option value="http">HTTP</option>
+          <option value="ws">WebSocket</option>
+        </select>
+        <input type="text" id="new-service-desc" placeholder="描述 (可选)" />
+        <button class="btn btn-primary" onclick="addService()">添加服务</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>已启动的服务 <span class="hint">(每个服务独立 URL 和 Token)</span></h2>
+      <div id="services-list"></div>
+      <p id="no-services" class="hint" style="display:none;">暂无服务，请添加</p>
+    </section>
+
+    <section class="card">
+      <h2>全局配置</h2>
+      <div class="config-row">
+        <label>Token 长度:</label>
+        <input type="number" id="token-length" min="4" max="32" value="8" />
+      </div>
+      <div class="config-row">
+        <label>过期时间(分钟):</label>
+        <input type="number" id="expire-minutes" min="0" value="60" />
+        <span class="hint">0 表示永不过期</span>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
